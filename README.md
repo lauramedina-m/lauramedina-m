@@ -62,8 +62,8 @@ Estudio **2º de Desarrollo de Aplicaciones Web (DAW)** en UNIR.
 <img align="right" height="150" src="https://media.giphy.com/media/ENY5vJgJPEfG3Ym14H/giphy.gif" alt="gif" />
 
 <div align="left">
-  <a href="ENLACE_LINKEDIN" target="_blank"><img src="https://www.linkedin.com/in/lauramedinam/" width="52" height="40" alt="LinkedIn" /></a>
-  <a href="mailto:TU_EMAIL" target="_blank"><img src="lauramedina.dmm@gmail.com" width="52" height="40" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/lauramedinam/" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" /></a>
+  <a href="lauramedina.dmm@gmail.com" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Email" /></a>
 </div>
 
 <br clear="both">
