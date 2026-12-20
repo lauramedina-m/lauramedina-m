@@ -1,7 +1,5 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&section=header&reversal=true&text=Laura%20Medina&fontSize=50&fontColor=FFFFFF&fontAlign=50&fontAlignY=45&desc=Desarrolladora%20Web%20%C2%B7%20Angular%20%C2%B7%20Spring%20Boot%20%C2%B7%20MySQL&descSize=21&descAlign=50&descAlignY=65&color=F8BBD0" alt="Laura Medina" />
 
-<img align="right" height="190" src="https://media.giphy.com/media/ENY5vJgJPEfG3Ym14H/giphy.gif" alt="gif" />
-
 ### Hola, mundo 👋
 
 Estudio **2º de Desarrollo de Aplicaciones Web (DAW)** en UNIR.
@@ -13,8 +11,6 @@ Estudio **2º de Desarrollo de Aplicaciones Web (DAW)** en UNIR.
 🌱 Aprendiendo: Spring Security, Django y despliegue de aplicaciones
 
 ⚡ Dato curioso: pasé 6 años en Mercadona antes de programar. De ahí me traigo constancia, trabajo en equipo y saber resolver problemas con presión y plazos. Ahora lo aplico al desarrollo web.
-
-<br clear="both">
 
 ## 🛠️ Tecnologías
 
@@ -44,6 +40,13 @@ Estudio **2º de Desarrollo de Aplicaciones Web (DAW)** en UNIR.
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="Azure" />
 </div>
 
+## 📊 Estadísticas
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lauramedina-m&layout=compact&locale=es&theme=gruvbox_light&langs_count=8" alt="Lenguajes más usados" />
+  <img height="165" src="https://streak-stats.demolab.com?user=lauramedina-m&locale=es&theme=gruvbox_light&border_radius=5" alt="Racha de contribuciones" />
+</div>
+
 ## 🚀 Proyectos destacados
 
 **[MDA Conecta](https://github.com/lauramedina-m/mda-conecta)** · Plataforma de gestión de ministerios y eventos para una iglesia de Vitoria. Proyecto final de DAW en equipo.
@@ -56,9 +59,13 @@ Estudio **2º de Desarrollo de Aplicaciones Web (DAW)** en UNIR.
 
 ## 📫 Contacto
 
+<img align="right" height="150" src="https://media.giphy.com/media/ENY5vJgJPEfG3Ym14H/giphy.gif" alt="gif" />
+
 <div align="left">
   <a href="ENLACE_LINKEDIN" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" /></a>
   <a href="mailto:TU_EMAIL" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Email" /></a>
 </div>
+
+<br clear="both">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&reversal=true&color=F8BBD0" alt="" />
