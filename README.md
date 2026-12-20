@@ -8,7 +8,7 @@ Estudio **2º de Desarrollo de Aplicaciones Web (DAW)** en UNIR.
 
 🔭 Trabajando en: [**MDA Conecta**](https://github.com/lauramedina-m/mda-conecta)
 
-🌱 Aprendiendo: Spring Security, Django, Angular y despliegue de aplicaciones
+🌱 Aprendiendo: Spring Security, Django y despliegue de aplicaciones
 
 ⚡ Dato curioso: pasé 6 años en Mercadona antes de programar. De ahí me traigo constancia, trabajo en equipo y saber resolver problemas con presión y plazos. Ahora lo aplico al desarrollo web.
 
@@ -62,8 +62,8 @@ Estudio **2º de Desarrollo de Aplicaciones Web (DAW)** en UNIR.
 <img align="right" height="150" src="https://media.giphy.com/media/ENY5vJgJPEfG3Ym14H/giphy.gif" alt="gif" />
 
 <div align="left">
-  <a href="ENLACE_LINKEDIN" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="LinkedIn" /></a>
-  <a href="mailto:TU_EMAIL" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Email" /></a>
+  <a href="ENLACE_LINKEDIN" target="_blank"><img src="https://www.linkedin.com/in/lauramedinam/" width="52" height="40" alt="LinkedIn" /></a>
+  <a href="mailto:TU_EMAIL" target="_blank"><img src="lauramedina.dmm@gmail.com" width="52" height="40" alt="Email" /></a>
 </div>
 
 <br clear="both">
