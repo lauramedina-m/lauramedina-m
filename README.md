@@ -8,7 +8,7 @@ Estudio **2º de Desarrollo de Aplicaciones Web (DAW)** en UNIR.
 
 🔭 Trabajando en: [**MDA Conecta**](https://github.com/lauramedina-m/mda-conecta)
 
-🌱 Aprendiendo: Spring Security, Django y despliegue de aplicaciones
+🌱 Aprendiendo: Spring Security, Django, Angular y despliegue de aplicaciones
 
 ⚡ Dato curioso: pasé 6 años en Mercadona antes de programar. De ahí me traigo constancia, trabajo en equipo y saber resolver problemas con presión y plazos. Ahora lo aplico al desarrollo web.
 
